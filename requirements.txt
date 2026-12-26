@@ -3,3 +3,4 @@ pandas
 plotly
 pyserial
 requests
+gunicorn
